@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحمدي</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f5f5f5;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .greeting {
+            font-size: 3.5rem;
+            font-weight: bold;
+            color: #2c3e50;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            line-height: 1.4;
+            padding: 20px;
+        }
+        
+        /* للجوالات */
+        @media (max-width: 768px) {
+            .greeting {
+                font-size: 2.5rem;
+            }
+        }
+        
+        /* للأجهزة صغيرة جدًا */
+        @media (max-width: 480px) {
+            .greeting {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="greeting">
+       <br>
+        تم اختراق هاتفك بنجاح 
+☠️☠️😎
+    </div>
+</body>
+</html>
